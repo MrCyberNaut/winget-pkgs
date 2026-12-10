@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json
+
+PackageIdentifier: ArnavSawant.NotchBar
+PackageVersion: 1.1.1
+PackageLocale: en-US
+Publisher: Arnav Sawant
+PublisherUrl: https://getnotch.bar
+PublisherSupportUrl: https://getnotch.bar
+PackageName: NotchBar
+PackageUrl: https://getnotch.bar
+License: Proprietary
+LicenseUrl: https://getnotch.bar
+Copyright: Copyright (c) 2026 Arnav Sawant
+ShortDescription: A Dynamic Island for Windows. A notch at the top of your screen with music, clock, system stats, calendar and notifications.
+Description: NotchBar turns the top of your Windows screen into a live notch. It shows what is playing, the time, battery and system load, your Google Calendar, and message notifications, and expands on hover into widgets. Commercial software with a free allowance; a licence key is entered in the app.
+Moniker: notchbar
+Tags:
+- dynamic-island
+- notch
+- widgets
+- overlay
+- music
+- productivity
+ReleaseNotes: |-
+  Try NotchBar free for 7 days: every feature, no card, no account.
+  Buying from inside the app now applies the launch price.
+  If the notch window ever goes blank, NotchBar restarts itself.
+  Security and update-engine upgrades, and fixes.
+ReleaseNotesUrl: https://github.com/MrCyberNaut/notchbar-releases/releases/tag/v1.1.1
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0
